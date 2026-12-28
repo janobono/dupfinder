@@ -38,7 +38,7 @@ fn main() {
 
     let hashed: Vec<_> = groups
         .par_iter()
-        .filter(|(_, group_files)| group_files.len() > 1)
+        .filter(|(_, group_files)| group_files.len() > 2)
         .map(|(size, group_files)| (size, group_by_hash(group_files)))
         .collect();
 
